@@ -6,4 +6,5 @@ Some other topics I found interesting from CSE 29:
 - Syscalls
 - Networking and sockets
 - OS concepts: threads, processes, interrupts
-  
+
+[Back to homepage](index.html)
