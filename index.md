@@ -1,6 +1,6 @@
 ## CSE 29
 
-Hello! I am a CS student at UC San Diego. 
+Hello! I am a **CS student at UC San Diego**.
 
 ## CSE 29 Topics
 [My favorite topics from CSE 29](topics.html)
