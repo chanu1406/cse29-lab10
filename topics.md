@@ -1,4 +1,4 @@
-#Some of my favorite topics from CSE 29 Systems Programming
+## Some of my favorite topics from CSE 29 Systems Programming
 
 I find it interesting how C allows programmers to manually manage memory, with dynamic memory allocation. 
 Some other topics I found interesting from CSE 29:
